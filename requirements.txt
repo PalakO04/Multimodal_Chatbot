@@ -1,0 +1,8 @@
+langchain-core
+streamlit
+transformers
+torch
+Pillow
+langchain
+ollama
+langchain-community
